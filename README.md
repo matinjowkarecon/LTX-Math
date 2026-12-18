@@ -1,5 +1,7 @@
 <div align="center">
 
+<p align="center"><img src="branding/logo-dark.svg" width="144" alt="LTX Math logo" /></p>
+
 # LTX Math
 
 **Write mathematics naturally, right inside Telegram.**

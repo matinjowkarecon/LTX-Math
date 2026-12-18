@@ -1,5 +1,7 @@
 <div dir="rtl">
 
+<p align="center"><img src="branding/logo-dark.svg" width="144" alt="LTX Math logo" /></p>
+
 # LTX Math
 
 **ریاضی‌نویسی طبیعی، مستقیم در تلگرام**
