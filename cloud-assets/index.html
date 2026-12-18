@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><title>LTX Math</title><script src="/startup.js?v=24audit12"></script><link id="ltx-critical-style" rel="stylesheet" href="/critical.css?v=24audit12">
+
+
+</head>
+<body>
+<main id="workspace">
+<header><span class="brand-mark" aria-hidden="true">∑</span><div class="heading"><h1>LTX Math</h1><p>متن و فرمول، در یک پیام</p></div><button id="language-toggle" disabled type="button" class="quiet" aria-label="EN — English">EN</button><button id="help-toggle" disabled type="button" aria-controls="help" class="icon" aria-label="راهنما" title="راهنما">؟</button></header>
+<template id="deferred-help"></template>
+<section class="editor" id="editor" aria-label="نوشتن پیام">
+  <div class="editor-head"><h2>پیام</h2><div class="row"><button id="doc-undo" disabled class="icon" aria-label="لغو تغییر پیام" title="لغو تغییر پیام">↶</button><button id="doc-redo" disabled class="icon" aria-label="بازانجام تغییر پیام" title="بازانجام تغییر پیام">↷</button><button id="clear-message" disabled class="icon" aria-label="پاک‌کردن پیام" title="پاک‌کردن پیام">×</button></div></div>
+  <div id="message-surface"><div id="startup-box" hidden><textarea id="startup-text" maxlength="65536" rows="6" dir="auto" aria-label="متن پیام" placeholder="پیامت را اینجا بنویس…"></textarea><button id="startup-continue" type="button" class="quiet" hidden>ادامه در ویرایشگر کامل</button><button id="startup-reload" type="button" class="quiet" hidden>بارگذاری دوبارهٔ ویرایشگر</button></div><div id="parts" class="document" dir="auto" role="group" aria-label="متن و فرمول پیام"></div><span id="message-placeholder" aria-hidden="true">پیامت را اینجا بنویس…</span></div>
+  <div class="text-tools" id="text-tools"><div id="quick-tools" role="group" aria-label="Math tools"><button type="button" disabled data-quick="fraction"><span class="quick-tool-glyph" aria-hidden="true">a⁄b</span><span class="quick-tool-label">کسر</span></button><button type="button" disabled data-quick="power"><span class="quick-tool-glyph" aria-hidden="true">x²</span><span class="quick-tool-label">توان</span></button><button type="button" disabled data-quick="root"><span class="quick-tool-glyph" aria-hidden="true">√x</span><span class="quick-tool-label">ریشه</span></button><button type="button" disabled data-quick="expression"><span class="quick-tool-glyph" aria-hidden="true">ƒ(x)</span><span class="quick-tool-label">عبارت</span></button><button id="add-math" disabled type="button" class="quiet">بیشتر…</button></div><button id="convert-selection" type="button" hidden>تبدیل انتخاب به فرمول</button><button id="add-text" disabled type="button" class="icon" aria-label="افزودن متن" title="افزودن متن">＋</button><select id="text-style" aria-label="قالب متن" disabled><option value="plain">معمولی</option></select><button id="toggle-display" type="button" hidden>خط جداگانه</button><button id="delete-formula" type="button" hidden>حذف فرمول</button></div>
+  <div id="link-panel" hidden class="row"><input id="link-url" type="url" dir="ltr" placeholder="https://example.org" aria-label="آدرس لینک"><button id="apply-link" type="button">ثبت لینک</button></div>
+  <p id="onboarding" class="hint">برای نوشتن کسر، توان و ریشه، روی «درج فرمول» بزن.</p>
+</section>
+<section id="startup-recovery" hidden aria-labelledby="startup-recovery-title"><h2 id="startup-recovery-title">متن نوشته‌شده هنگام بارگذاری</h2><p id="startup-recovery-note">پیش‌نویس دیگری باز شده است یا ذخیرهٔ انتقال تأیید نشد. متن زیر جداگانه حفظ شده است؛ آن را کپی کن یا پس از بررسی کنار بگذار.</p><textarea id="startup-recovery-text" readonly dir="auto" rows="4" aria-label="متن بازیابی‌شده"></textarea><div class="row wrap"><button id="startup-copy" type="button">کپی متن</button><button id="startup-dismiss" type="button" class="quiet">کنار گذاشتن متن</button></div></section><template id="deferred-quick-panel"></template>
+<template id="deferred-struct-panel"></template>
+<template id="deferred-raw-panel"></template>
+<template id="deferred-preview-card"></template>
+<details id="options" inert><summary id="options-label">ابزارها و تنظیمات</summary><template id="deferred-option-tools"></template></details><p id="readiness" role="status" aria-live="polite"></p><p id="startup-storage-warning" role="status" class="hint" hidden>ذخیرهٔ محلی ممکن نشد؛ قبل از بستن متن را کپی کن.</p><p id="share-warning" role="status" class="hint" hidden>نتیجهٔ ارسال قبلی نامشخص است؛ پیش از ارسال مجدد، چت را بررسی کن.</p><p id="local-save-warning" role="status" class="hint" hidden>ذخیرهٔ محلی ممکن نشد؛ پیش از بستن، نوشته را کپی کن.</p><button id="retry-open" class="quiet" type="button" hidden>تلاش دوباره</button>
+<template id="deferred-fallback"></template>
+</main>
+<footer><div id="delivery-feedback"><p id="status" role="status" aria-live="polite"></p><button id="stop-share-wait" class="quiet" type="button" hidden>توقف انتظار</button><button id="copy-diagnostic" class="quiet" type="button" hidden>کپی گزارش خطا</button></div><div class="delivery"><button id="preview" type="button" disabled aria-label="پیش‌نمایش پیام">پیش‌نمایش</button><button id="send" class="primary" type="button" disabled>انتخاب چت و ارسال <span aria-hidden="true">↗</span></button></div></footer>
+</body></html>

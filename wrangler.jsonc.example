@@ -1,0 +1,19 @@
+{
+  "name": "ltx-math-example",
+  "main": "src/entry.py",
+  "compatibility_date": "2026-12-16",
+  "compatibility_flags": ["python_workers"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {"directory": "cloud-assets"},
+  "d1_databases": [
+    {"binding": "DB", "database_name": "ltx-math-example-db", "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"}
+  ],
+  "vars": {
+    "BASE_URL": "https://your-worker.example.invalid",
+    "BOT_USERNAME": "your_math_bot",
+    "ALLOWED_USERS": "REPLACE_WITH_YOUR_NUMERIC_TELEGRAM_ID"
+  },
+  "observability": {"enabled": false},
+  "triggers": {"crons": ["*/15 * * * *"]}
+}

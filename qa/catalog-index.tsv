@@ -1,0 +1,352 @@
+ID	FA	EN	Group	Example LaTeX	Insertion template
+lib_alpha	آلفا	alpha	یونانی	\alpha	\alpha 
+lib_eta	اتا	eta	یونانی	\eta	\eta 
+lib_beta	بتا	beta	یونانی	\beta	\beta 
+lib_gamma	گاما	gamma	یونانی	\gamma	\gamma 
+lib_delta	دلتا	delta	یونانی	\delta	\delta 
+lib_epsilon	اپسیلون	epsilon	یونانی	\epsilon	\epsilon 
+lib_varepsilon	اپسیلون جایگزین	variant epsilon	یونانی	\varepsilon	\varepsilon 
+lib_zeta	زتا	zeta	یونانی	\zeta	\zeta 
+lib_theta	تتا	theta	یونانی	\theta	\theta 
+lib_vartheta	تتا جایگزین	variant theta	یونانی	\vartheta	\vartheta 
+lib_iota	یوتا	iota	یونانی	\iota	\iota 
+lib_kappa	کاپا	kappa	یونانی	\kappa	\kappa 
+lib_varkappa	کاپا جایگزین	variant kappa	یونانی	\varkappa	\varkappa 
+lib_lambda	لامبدا	lambda	یونانی	\lambda	\lambda 
+lib_mu	مو	mu	یونانی	\mu	\mu 
+lib_nu	نو	nu	یونانی	\nu	\nu 
+lib_xi	کسی	xi	یونانی	\xi	\xi 
+lib_pi	پی	pi	یونانی	\pi	\pi 
+lib_varpi	پی جایگزین	variant pi	یونانی	\varpi	\varpi 
+lib_rho	رو	rho	یونانی	\rho	\rho 
+lib_varrho	رو جایگزین	variant rho	یونانی	\varrho	\varrho 
+lib_sigma	سیگما	sigma	یونانی	\sigma	\sigma 
+lib_varsigma	سیگما پایانی	final sigma	یونانی	\varsigma	\varsigma 
+lib_tau	تاو	tau	یونانی	\tau	\tau 
+lib_upsilon	اوپسیلون	upsilon	یونانی	\upsilon	\upsilon 
+lib_phi	فی	phi	یونانی	\phi	\phi 
+lib_varphi	فی جایگزین	variant phi	یونانی	\varphi	\varphi 
+lib_chi	خی	chi	یونانی	\chi	\chi 
+lib_psi	پسی	psi	یونانی	\psi	\psi 
+lib_omega	امگا	omega	یونانی	\omega	\omega 
+lib_Gamma	گاما بزرگ	capital Gamma	یونانی	\Gamma	\Gamma 
+lib_Delta	دلتا بزرگ	capital Delta	یونانی	\Delta	\Delta 
+lib_Theta	تتا بزرگ	capital Theta	یونانی	\Theta	\Theta 
+lib_Lambda	لامبدا بزرگ	capital Lambda	یونانی	\Lambda	\Lambda 
+lib_Xi	کسی بزرگ	capital Xi	یونانی	\Xi	\Xi 
+lib_Pi	پی بزرگ	capital Pi	یونانی	\Pi	\Pi 
+lib_Sigma	سیگما بزرگ	capital Sigma	یونانی	\Sigma	\Sigma 
+lib_Upsilon	اوپسیلون بزرگ	capital Upsilon	یونانی	\Upsilon	\Upsilon 
+lib_Phi	فی بزرگ	capital Phi	یونانی	\Phi	\Phi 
+lib_Psi	پسی بزرگ	capital Psi	یونانی	\Psi	\Psi 
+lib_Omega	امگا بزرگ	capital Omega	یونانی	\Omega	\Omega 
+lib_digamma	دیگاما	digamma	یونانی	\digamma	\digamma 
+lib_leqslant	کوچکتر مساوی مایل	slanted less equal	روابط و مقایسه	\leqslant	\leqslant 
+lib_geqslant	بزرگتر مساوی مایل	slanted greater equal	روابط و مقایسه	\geqslant	\geqslant 
+lib_lesssim	کوچکتر یا مشابه	less similar	روابط و مقایسه	\lesssim	\lesssim 
+lib_gtrsim	بزرگتر یا مشابه	greater similar	روابط و مقایسه	\gtrsim	\gtrsim 
+lib_lessapprox	کوچکتر یا تقریبی	less approximate	روابط و مقایسه	\lessapprox	\lessapprox 
+lib_gtrapprox	بزرگتر یا تقریبی	greater approximate	روابط و مقایسه	\gtrapprox	\gtrapprox 
+lib_lessgtr	کوچکتر یا بزرگتر	less greater	روابط و مقایسه	\lessgtr	\lessgtr 
+lib_gtrless	بزرگتر یا کوچکتر	greater less	روابط و مقایسه	\gtrless	\gtrless 
+lib_leqq	کوچکتر مساوی دوخط	less double equal	روابط و مقایسه	\leqq	\leqq 
+lib_geqq	بزرگتر مساوی دوخط	greater double equal	روابط و مقایسه	\geqq	\geqq 
+lib_lneq	کوچکتر نامساوی	less not equal	روابط و مقایسه	\lneq	\lneq 
+lib_gneq	بزرگتر نامساوی	greater not equal	روابط و مقایسه	\gneq	\gneq 
+lib_lneqq	کوچکتر نامساوی دوخط	less not double equal	روابط و مقایسه	\lneqq	\lneqq 
+lib_gneqq	بزرگتر نامساوی دوخط	greater not double equal	روابط و مقایسه	\gneqq	\gneqq 
+lib_nleq	نه کوچکتر مساوی	not less equal	روابط و مقایسه	\nleq	\nleq 
+lib_ngeq	نه بزرگتر مساوی	not greater equal	روابط و مقایسه	\ngeq	\ngeq 
+lib_nless	نه کوچکتر	not less	روابط و مقایسه	\nless	\nless 
+lib_ngtr	نه بزرگتر	not greater	روابط و مقایسه	\ngtr	\ngtr 
+lib_prec	پیشین	precedes	روابط و مقایسه	\prec	\prec 
+lib_succ	پسین	succeeds	روابط و مقایسه	\succ	\succ 
+lib_preceq	پیشین یا مساوی	precedes equal	روابط و مقایسه	\preceq	\preceq 
+lib_succeq	پسین یا مساوی	succeeds equal	روابط و مقایسه	\succeq	\succeq 
+lib_precsim	پیشین مشابه	precedes similar	روابط و مقایسه	\precsim	\precsim 
+lib_succsim	پسین مشابه	succeeds similar	روابط و مقایسه	\succsim	\succsim 
+lib_nprec	نه پیشین	not precedes	روابط و مقایسه	\nprec	\nprec 
+lib_nsucc	نه پسین	not succeeds	روابط و مقایسه	\nsucc	\nsucc 
+lib_asymp	هم‌ارزی مجانبی	asymptotic equivalence	روابط و مقایسه	\asymp	\asymp 
+lib_approxeq	تقریباً معادل	approximately equivalent	روابط و مقایسه	\approxeq	\approxeq 
+lib_thicksim	مشابه	thick similarity	روابط و مقایسه	\thicksim	\thicksim 
+lib_backsim	مشابه معکوس	reverse similarity	روابط و مقایسه	\backsim	\backsim 
+lib_backsimeq	هم‌ارزی معکوس	reverse similar equal	روابط و مقایسه	\backsimeq	\backsimeq 
+lib_bumpeq	تساوی خمیده	bump equal	روابط و مقایسه	\bumpeq	\bumpeq 
+lib_Bumpeq	هم‌ارزی خمیده	double bump equal	روابط و مقایسه	\Bumpeq	\Bumpeq 
+lib_doteq	تساوی نقطه‌دار	dot equal	روابط و مقایسه	\doteq	\doteq 
+lib_doteqdot	تساوی دو نقطه	double dot equal	روابط و مقایسه	\doteqdot	\doteqdot 
+lib_triangleq	تساوی تعریفی	triangle equal	روابط و مقایسه	\triangleq	\triangleq 
+lib_circeq	تساوی دایره	circle equal	روابط و مقایسه	\circeq	\circeq 
+lib_fallingdotseq	تقریب نقطه‌ای	falling dots equal	روابط و مقایسه	\fallingdotseq	\fallingdotseq 
+lib_risingdotseq	تقریب نقطه‌ای معکوس	rising dots equal	روابط و مقایسه	\risingdotseq	\risingdotseq 
+lib_coloneqq	تعریف برابر	colon equals	روابط و مقایسه	\coloneqq	\coloneqq 
+lib_eqqcolon	برابر تعریف	equals colon	روابط و مقایسه	\eqqcolon	\eqqcolon 
+lib_ncong	ناهم‌نهشتی	not congruent	روابط و مقایسه	\ncong	\ncong 
+lib_nsim	نامشابه	not similar	روابط و مقایسه	\nsim	\nsim 
+lib_nparallel	ناموازی	not parallel	روابط و مقایسه	\nparallel	\nparallel 
+lib_therefore	بنابراین	therefore	روابط و مقایسه	\therefore	\therefore 
+lib_because	زیرا	because	روابط و مقایسه	\because	\because 
+lib_nearrow	پیکان شمال شرق	north east arrow	پیکان‌ها	\nearrow	\nearrow 
+lib_searrow	پیکان جنوب شرق	south east arrow	پیکان‌ها	\searrow	\searrow 
+lib_swarrow	پیکان جنوب غرب	south west arrow	پیکان‌ها	\swarrow	\swarrow 
+lib_nwarrow	پیکان شمال غرب	north west arrow	پیکان‌ها	\nwarrow	\nwarrow 
+lib_hookrightarrow	پیکان تزریق راست	right hook arrow	پیکان‌ها	\hookrightarrow	\hookrightarrow 
+lib_hookleftarrow	پیکان تزریق چپ	left hook arrow	پیکان‌ها	\hookleftarrow	\hookleftarrow 
+lib_twoheadrightarrow	پیکان دوسر راست	right two head arrow	پیکان‌ها	\twoheadrightarrow	\twoheadrightarrow 
+lib_twoheadleftarrow	پیکان دوسر چپ	left two head arrow	پیکان‌ها	\twoheadleftarrow	\twoheadleftarrow 
+lib_rightarrowtail	پیکان دنباله راست	right tail arrow	پیکان‌ها	\rightarrowtail	\rightarrowtail 
+lib_leftarrowtail	پیکان دنباله چپ	left tail arrow	پیکان‌ها	\leftarrowtail	\leftarrowtail 
+lib_longmapsto	نگاشت بلند	long maps to	پیکان‌ها	\longmapsto	\longmapsto 
+lib_rightsquigarrow	پیکان موجی راست	right squiggle arrow	پیکان‌ها	\rightsquigarrow	\rightsquigarrow 
+lib_leftrightsquigarrow	پیکان موجی دوطرفه	left right squiggle arrow	پیکان‌ها	\leftrightsquigarrow	\leftrightsquigarrow 
+lib_leadsto	منتهی به	leads to	پیکان‌ها	\leadsto	\leadsto 
+lib_curvearrowleft	پیکان منحنی چپ	curved left arrow	پیکان‌ها	\curvearrowleft	\curvearrowleft 
+lib_curvearrowright	پیکان منحنی راست	curved right arrow	پیکان‌ها	\curvearrowright	\curvearrowright 
+lib_circlearrowleft	پیکان دورانی چپ	counterclockwise arrow	پیکان‌ها	\circlearrowleft	\circlearrowleft 
+lib_circlearrowright	پیکان دورانی راست	clockwise arrow	پیکان‌ها	\circlearrowright	\circlearrowright 
+lib_looparrowleft	پیکان حلقه چپ	left loop arrow	پیکان‌ها	\looparrowleft	\looparrowleft 
+lib_looparrowright	پیکان حلقه راست	right loop arrow	پیکان‌ها	\looparrowright	\looparrowright 
+lib_leftleftarrows	دو پیکان چپ	double left arrows	پیکان‌ها	\leftleftarrows	\leftleftarrows 
+lib_rightrightarrows	دو پیکان راست	double right arrows	پیکان‌ها	\rightrightarrows	\rightrightarrows 
+lib_leftrightarrows	پیکان‌های چپ راست	left right arrows	پیکان‌ها	\leftrightarrows	\leftrightarrows 
+lib_rightleftarrows	پیکان‌های راست چپ	right left arrows	پیکان‌ها	\rightleftarrows	\rightleftarrows 
+lib_leftharpoonup	نیم‌پیکان چپ بالا	left harpoon up	پیکان‌ها	\leftharpoonup	\leftharpoonup 
+lib_leftharpoondown	نیم‌پیکان چپ پایین	left harpoon down	پیکان‌ها	\leftharpoondown	\leftharpoondown 
+lib_rightharpoonup	نیم‌پیکان راست بالا	right harpoon up	پیکان‌ها	\rightharpoonup	\rightharpoonup 
+lib_rightharpoondown	نیم‌پیکان راست پایین	right harpoon down	پیکان‌ها	\rightharpoondown	\rightharpoondown 
+lib_rightleftharpoons	تعادل	right left harpoons	پیکان‌ها	\rightleftharpoons	\rightleftharpoons 
+lib_leftrightharpoons	نیم‌پیکان متقابل	left right harpoons	پیکان‌ها	\leftrightharpoons	\leftrightharpoons 
+lib_upharpoonleft	نیم‌پیکان بالا چپ	up harpoon left	پیکان‌ها	\upharpoonleft	\upharpoonleft 
+lib_upharpoonright	نیم‌پیکان بالا راست	up harpoon right	پیکان‌ها	\upharpoonright	\upharpoonright 
+lib_downharpoonleft	نیم‌پیکان پایین چپ	down harpoon left	پیکان‌ها	\downharpoonleft	\downharpoonleft 
+lib_downharpoonright	نیم‌پیکان پایین راست	down harpoon right	پیکان‌ها	\downharpoonright	\downharpoonright 
+lib_nleftarrow	نفی پیکان چپ	not left arrow	پیکان‌ها	\nleftarrow	\nleftarrow 
+lib_nrightarrow	نفی پیکان راست	not right arrow	پیکان‌ها	\nrightarrow	\nrightarrow 
+lib_nleftrightarrow	نفی پیکان دوطرفه	not left right arrow	پیکان‌ها	\nleftrightarrow	\nleftrightarrow 
+lib_nLeftarrow	نفی استلزام چپ	not double left arrow	پیکان‌ها	\nLeftarrow	\nLeftarrow 
+lib_nRightarrow	نفی استلزام راست	not double right arrow	پیکان‌ها	\nRightarrow	\nRightarrow 
+lib_nLeftrightarrow	نفی هم‌ارزی	not double left right arrow	پیکان‌ها	\nLeftrightarrow	\nLeftrightarrow 
+lib_oplus	جمع مستقیم	direct sum	عملگرها و مجموعه‌ها	\oplus	\oplus 
+lib_ominus	تفریق دایره‌ای	circled minus	عملگرها و مجموعه‌ها	\ominus	\ominus 
+lib_otimes	ضرب تانسوری	tensor product	عملگرها و مجموعه‌ها	\otimes	\otimes 
+lib_oslash	تقسیم دایره‌ای	circled slash	عملگرها و مجموعه‌ها	\oslash	\oslash 
+lib_odot	نقطه دایره‌ای	circled dot	عملگرها و مجموعه‌ها	\odot	\odot 
+lib_circledast	ستاره دایره‌ای	circled asterisk	عملگرها و مجموعه‌ها	\circledast	\circledast 
+lib_circledcirc	دایره دایره‌ای	circled circle	عملگرها و مجموعه‌ها	\circledcirc	\circledcirc 
+lib_boxplus	جمع مربعی	boxed plus	عملگرها و مجموعه‌ها	\boxplus	\boxplus 
+lib_boxminus	تفریق مربعی	boxed minus	عملگرها و مجموعه‌ها	\boxminus	\boxminus 
+lib_boxtimes	ضرب مربعی	boxed times	عملگرها و مجموعه‌ها	\boxtimes	\boxtimes 
+lib_boxdot	نقطه مربعی	boxed dot	عملگرها و مجموعه‌ها	\boxdot	\boxdot 
+lib_uplus	اجتماع مجزا	multiset union	عملگرها و مجموعه‌ها	\uplus	\uplus 
+lib_sqcup	اجتماع مربعی	square union	عملگرها و مجموعه‌ها	\sqcup	\sqcup 
+lib_sqcap	اشتراک مربعی	square intersection	عملگرها و مجموعه‌ها	\sqcap	\sqcap 
+lib_sqsubset	زیرمجموعه مربعی	square subset	عملگرها و مجموعه‌ها	\sqsubset	\sqsubset 
+lib_sqsupset	ابر مجموعه مربعی	square superset	عملگرها و مجموعه‌ها	\sqsupset	\sqsupset 
+lib_sqsubseteq	زیرمجموعه مربعی مساوی	square subset equal	عملگرها و مجموعه‌ها	\sqsubseteq	\sqsubseteq 
+lib_sqsupseteq	ابر مجموعه مربعی مساوی	square superset equal	عملگرها و مجموعه‌ها	\sqsupseteq	\sqsupseteq 
+lib_nsubseteq	نه زیرمجموعه	not subset equal	عملگرها و مجموعه‌ها	\nsubseteq	\nsubseteq 
+lib_nsupseteq	نه ابر مجموعه	not superset equal	عملگرها و مجموعه‌ها	\nsupseteq	\nsupseteq 
+lib_subsetneqq	زیرمجموعه سره	strict double subset	عملگرها و مجموعه‌ها	\subsetneqq	\subsetneqq 
+lib_supsetneqq	ابر مجموعه سره	strict double superset	عملگرها و مجموعه‌ها	\supsetneqq	\supsetneqq 
+lib_smallsetminus	تفاضل مجموعه	small set minus	عملگرها و مجموعه‌ها	\smallsetminus	\smallsetminus 
+lib_wr	ضرب حلقه‌ای	wreath product	عملگرها و مجموعه‌ها	\wr	\wr 
+lib_amalg	هم‌محصول	amalgamation	عملگرها و مجموعه‌ها	\amalg	\amalg 
+lib_ltimes	ضرب نیمه مستقیم چپ	left semidirect product	عملگرها و مجموعه‌ها	\ltimes	\ltimes 
+lib_rtimes	ضرب نیمه مستقیم راست	right semidirect product	عملگرها و مجموعه‌ها	\rtimes	\rtimes 
+lib_leftthreetimes	ضرب سه‌گانه چپ	left three times	عملگرها و مجموعه‌ها	\leftthreetimes	\leftthreetimes 
+lib_rightthreetimes	ضرب سه‌گانه راست	right three times	عملگرها و مجموعه‌ها	\rightthreetimes	\rightthreetimes 
+lib_intercal	ترانهاده عملگری	intercal	عملگرها و مجموعه‌ها	\intercal	\intercal 
+lib_veebar	یا انحصاری	exclusive or	عملگرها و مجموعه‌ها	\veebar	\veebar 
+lib_barwedge	ناند	bar wedge	عملگرها و مجموعه‌ها	\barwedge	\barwedge 
+lib_curlywedge	و خمیده	curly wedge	عملگرها و مجموعه‌ها	\curlywedge	\curlywedge 
+lib_curlyvee	یا خمیده	curly vee	عملگرها و مجموعه‌ها	\curlyvee	\curlyvee 
+lib_vdash	استنتاج	turnstile	عملگرها و مجموعه‌ها	\vdash	\vdash 
+lib_models	مدل منطقی	models	عملگرها و مجموعه‌ها	\models	\models 
+lib_Vdash	استنتاج قوی	double turnstile	عملگرها و مجموعه‌ها	\Vdash	\Vdash 
+lib_Vvdash	استنتاج سه خط	triple turnstile	عملگرها و مجموعه‌ها	\Vvdash	\Vvdash 
+lib_Dashv	استنتاج چپ دوخط	double reverse turnstile	عملگرها و مجموعه‌ها	\Dashv	\Dashv 
+lib_dashv	استنتاج چپ	reverse turnstile	عملگرها و مجموعه‌ها	\dashv	\dashv 
+lib_nvdash	عدم استنتاج	not turnstile	عملگرها و مجموعه‌ها	\nvdash	\nvdash 
+lib_nvDash	عدم مدل	not models	عملگرها و مجموعه‌ها	\nvDash	\nvDash 
+lib_nVdash	نفی استنتاج قوی	not double turnstile	عملگرها و مجموعه‌ها	\nVdash	\nVdash 
+lib_nVDash	نفی استنتاج دوسویه	negated double turnstile	عملگرها و مجموعه‌ها	\nVDash	\nVDash 
+lib_bigcup	اجتماع بزرگ	big union	عملگرها و مجموعه‌ها	\bigcup	\bigcup 
+lib_bigcap	اشتراک بزرگ	big intersection	عملگرها و مجموعه‌ها	\bigcap	\bigcap 
+lib_bigvee	یا بزرگ	big logical or	عملگرها و مجموعه‌ها	\bigvee	\bigvee 
+lib_bigwedge	و بزرگ	big logical and	عملگرها و مجموعه‌ها	\bigwedge	\bigwedge 
+lib_bigoplus	جمع مستقیم بزرگ	big direct sum	عملگرها و مجموعه‌ها	\bigoplus	\bigoplus 
+lib_bigotimes	ضرب تانسوری بزرگ	big tensor product	عملگرها و مجموعه‌ها	\bigotimes	\bigotimes 
+lib_bigodot	نقطه دایره‌ای بزرگ	big circled dot	عملگرها و مجموعه‌ها	\bigodot	\bigodot 
+lib_biguplus	اجتماع مجزا بزرگ	big multiset union	عملگرها و مجموعه‌ها	\biguplus	\biguplus 
+lib_bigsqcup	اجتماع مربعی بزرگ	big square union	عملگرها و مجموعه‌ها	\bigsqcup	\bigsqcup 
+lib_measuredangle	زاویه اندازه‌گیری شده	measured angle	هندسه و نمادهای ویژه	\measuredangle	\measuredangle 
+lib_sphericalangle	زاویه کروی	spherical angle	هندسه و نمادهای ویژه	\sphericalangle	\sphericalangle 
+lib_triangleleft	مثلث چپ	left triangle	هندسه و نمادهای ویژه	\triangleleft	\triangleleft 
+lib_triangleright	مثلث راست	right triangle	هندسه و نمادهای ویژه	\triangleright	\triangleright 
+lib_vartriangleleft	مثلث رابطه چپ	left relation triangle	هندسه و نمادهای ویژه	\vartriangleleft	\vartriangleleft 
+lib_vartriangleright	مثلث رابطه راست	right relation triangle	هندسه و نمادهای ویژه	\vartriangleright	\vartriangleright 
+lib_trianglelefteq	مثلث چپ مساوی	left triangle equal	هندسه و نمادهای ویژه	\trianglelefteq	\trianglelefteq 
+lib_trianglerighteq	مثلث راست مساوی	right triangle equal	هندسه و نمادهای ویژه	\trianglerighteq	\trianglerighteq 
+lib_bigtriangleup	مثلث بالا	large up triangle	هندسه و نمادهای ویژه	\bigtriangleup	\bigtriangleup 
+lib_bigtriangledown	مثلث پایین	large down triangle	هندسه و نمادهای ویژه	\bigtriangledown	\bigtriangledown 
+lib_blacktriangle	مثلث توپر	black triangle	هندسه و نمادهای ویژه	\blacktriangle	\blacktriangle 
+lib_blacktriangledown	مثلث پایین توپر	black down triangle	هندسه و نمادهای ویژه	\blacktriangledown	\blacktriangledown 
+lib_blacktriangleleft	مثلث چپ توپر	black left triangle	هندسه و نمادهای ویژه	\blacktriangleleft	\blacktriangleleft 
+lib_blacktriangleright	مثلث راست توپر	black right triangle	هندسه و نمادهای ویژه	\blacktriangleright	\blacktriangleright 
+lib_lozenge	لوزی	lozenge	هندسه و نمادهای ویژه	\lozenge	\lozenge 
+lib_blacklozenge	لوزی توپر	black lozenge	هندسه و نمادهای ویژه	\blacklozenge	\blacklozenge 
+lib_blacksquare	مربع توپر	black square	هندسه و نمادهای ویژه	\blacksquare	\blacksquare 
+lib_diamond	لوزی عملگر	diamond operator	هندسه و نمادهای ویژه	\diamond	\diamond 
+lib_checkmark	علامت تأیید	check mark	هندسه و نمادهای ویژه	\checkmark	\checkmark 
+lib_complement	متمم	complement	هندسه و نمادهای ویژه	\complement	\complement 
+lib_hslash	ثابت پلانک کاهش یافته	h slash	هندسه و نمادهای ویژه	\hslash	\hslash 
+lib_beth	بت	beth	هندسه و نمادهای ویژه	\beth	\beth 
+lib_gimel	گیمل	gimel	هندسه و نمادهای ویژه	\gimel	\gimel 
+lib_daleth	دالت	daleth	هندسه و نمادهای ویژه	\daleth	\daleth 
+lib_eth	ات	eth	هندسه و نمادهای ویژه	\eth	\eth 
+lib_mho	مو وارون	mho	هندسه و نمادهای ویژه	\mho	\mho 
+lib_Finv	اف وارون	turned F	هندسه و نمادهای ویژه	\Finv	\Finv 
+lib_Game	نماد بازی	game	هندسه و نمادهای ویژه	\Game	\Game 
+lib_Bbbk	میدان k	blackboard k	هندسه و نمادهای ویژه	\Bbbk	\Bbbk 
+lib_backprime	پریم معکوس	back prime	هندسه و نمادهای ویژه	\backprime	\backprime 
+lib_varpropto	تناسب جایگزین	variant proportional	هندسه و نمادهای ویژه	\varpropto	\varpropto 
+lib_surd	رادیکال نماد	surd	هندسه و نمادهای ویژه	\surd	\surd 
+lib_cot	کتانژانت	cotangent	توابع ویژه	\cot\left(x\right)	\cot\left(#0\right)
+lib_sec	سکانت	secant	توابع ویژه	\sec\left(x\right)	\sec\left(#0\right)
+lib_csc	کسکانت	cosecant	توابع ویژه	\csc\left(x\right)	\csc\left(#0\right)
+lib_arcsin	آرک سینوس	inverse sine	توابع ویژه	\arcsin\left(x\right)	\arcsin\left(#0\right)
+lib_arccos	آرک کسینوس	inverse cosine	توابع ویژه	\arccos\left(x\right)	\arccos\left(#0\right)
+lib_arctan	آرک تانژانت	inverse tangent	توابع ویژه	\arctan\left(x\right)	\arctan\left(#0\right)
+lib_sinh	سینوس هایپربولیک	hyperbolic sine	توابع ویژه	\sinh\left(x\right)	\sinh\left(#0\right)
+lib_cosh	کسینوس هایپربولیک	hyperbolic cosine	توابع ویژه	\cosh\left(x\right)	\cosh\left(#0\right)
+lib_tanh	تانژانت هایپربولیک	hyperbolic tangent	توابع ویژه	\tanh\left(x\right)	\tanh\left(#0\right)
+lib_coth	کتانژانت هایپربولیک	hyperbolic cotangent	توابع ویژه	\coth\left(x\right)	\coth\left(#0\right)
+lib_arg	آرگومان مختلط	complex argument	توابع ویژه	\arg\left(x\right)	\arg\left(#0\right)
+lib_dim	بعد	dimension	توابع ویژه	\dim\left(x\right)	\dim\left(#0\right)
+lib_ker	هسته	kernel	توابع ویژه	\ker\left(x\right)	\ker\left(#0\right)
+lib_hom	همریختی	homomorphism	توابع ویژه	\hom\left(x\right)	\hom\left(#0\right)
+lib_deg	درجه چندجمله‌ای	degree	توابع ویژه	\deg\left(x\right)	\deg\left(#0\right)
+lib_lg	لگاریتم دهدهی	decimal logarithm	توابع ویژه	\lg\left(x\right)	\lg\left(#0\right)
+lib_gcd	بزرگترین مقسوم علیه مشترک	greatest common divisor	توابع ویژه	\gcd\left(x\right)	\gcd\left(#0\right)
+lib_displayFraction	کسر نمایشی	Display fraction	ساختارهای پیشرفته	\dfrac{a}{b}	\dfrac{#@}{#?}
+lib_textFraction	کسر فشرده	Text fraction	ساختارهای پیشرفته	\tfrac{a}{b}	\tfrac{#@}{#?}
+lib_displayBinom	ترکیب نمایشی	Display binomial	ساختارهای پیشرفته	\dbinom{n}{k}	\dbinom{#?}{#?}
+lib_textBinom	ترکیب فشرده	Text binomial	ساختارهای پیشرفته	\tbinom{n}{k}	\tbinom{#?}{#?}
+lib_scripts	توان و اندیس همزمان	Subscript and superscript	ساختارهای پیشرفته	x_{i}^{2}	{#@}_{#?}^{#?}
+lib_floor	جزء صحیح پایین	Floor	ساختارهای پیشرفته	\left\lfloor x\right\rfloor	\left\lfloor #0\right\rfloor
+lib_ceiling	جزء صحیح بالا	Ceiling	ساختارهای پیشرفته	\left\lceil x\right\rceil	\left\lceil #0\right\rceil
+lib_anglePair	براکت زاویه‌ای	Angle brackets	ساختارهای پیشرفته	\left\langle x\right\rangle	\left\langle #0\right\rangle
+lib_overline	خط بلند بالا	Overline	ساختارهای پیشرفته	\overline{AB}	\overline{#@}
+lib_underline	خط زیر	Underline	ساختارهای پیشرفته	\underline{AB}	\underline{#@}
+lib_widehat	کلاه پهن	Wide hat	ساختارهای پیشرفته	\widehat{ABC}	\widehat{#@}
+lib_widetilde	مد پهن	Wide tilde	ساختارهای پیشرفته	\widetilde{ABC}	\widetilde{#@}
+lib_dot	نقطه بالا	Dot accent	ساختارهای پیشرفته	\dot{x}	\dot{#@}
+lib_ddot	دو نقطه بالا	Double dot	ساختارهای پیشرفته	\ddot{x}	\ddot{#@}
+lib_overbrace	آکولاد بالایی	Overbrace	ساختارهای پیشرفته	\overbrace{x+y}^{n}	\overbrace{#@}^{#?}
+lib_underbrace	آکولاد پایینی	Underbrace	ساختارهای پیشرفته	\underbrace{x+y}_{n}	\underbrace{#@}_{#?}
+lib_overset	نوشته بالای نماد	Overset	ساختارهای پیشرفته	\overset{a}{=}	\overset{#?}{#@}
+lib_underset	نوشته زیر نماد	Underset	ساختارهای پیشرفته	\underset{a}{=}	\underset{#?}{#@}
+lib_stackrel	رابطه با برچسب	Stacked relation	ساختارهای پیشرفته	\stackrel{a}{=}	\stackrel{#?}{#@}
+lib_textLabel	متن داخل فرمول	Text label	ساختارهای پیشرفته	\text{where}	\text{#?}
+lib_operator	عملگر دلخواه	Named operator	ساختارهای پیشرفته	\operatorname{rank}\left(A\right)	\operatorname{#?}\left(#0\right)
+lib_roman	حرف قائم	Upright math	ساختارهای پیشرفته	\mathrm{d}	\mathrm{#@}
+lib_italic	حرف مورب	Math italic	ساختارهای پیشرفته	\mathit{x}	\mathit{#@}
+lib_fraktur	حروف فرکتور	Fraktur	ساختارهای پیشرفته	\mathfrak{g}	\mathfrak{#@}
+lib_sans	حرف بدون سریف	Sans serif	ساختارهای پیشرفته	\mathsf{A}	\mathsf{#@}
+lib_mono	حرف تک عرض	Monospace	ساختارهای پیشرفته	\mathtt{x}	\mathtt{#@}
+lib_contour	انتگرال مسیر بسته	Contour integral	حسابان پیشرفته	\oint_C f(z)\,dz	\oint_{#?} #0\,d#?
+lib_limsup	حد بالایی	Limit superior	حسابان پیشرفته	\limsup_{n\to\infty}a_n	\limsup_{#?\to #?} #0
+lib_liminf	حد پایینی	Limit inferior	حسابان پیشرفته	\liminf_{n\to\infty}a_n	\liminf_{#?\to #?} #0
+lib_rightLimit	حد راست	Right-hand limit	حسابان پیشرفته	\lim_{x\to 0^{+}}f(x)	\lim_{#?\to #?^{+}} #0
+lib_leftLimit	حد چپ	Left-hand limit	حسابان پیشرفته	\lim_{x\to 0^{-}}f(x)	\lim_{#?\to #?^{-}} #0
+lib_nDerivative	مشتق مرتبه n	Nth derivative	حسابان پیشرفته	\frac{d^n f}{dx^n}	\frac{d^{#?}#?}{d#?^{#?}}
+lib_mixedPartial	مشتق جزئی مختلط	Mixed partial	حسابان پیشرفته	\frac{\partial^2 f}{\partial x\partial y}	\frac{\partial^{2}#?}{\partial #?\partial #?}
+lib_totalDifferential	دیفرانسیل کل	Total differential	حسابان پیشرفته	df=\frac{\partial f}{\partial x}dx+\frac{\partial f}{\partial y}dy	d#?=\frac{\partial #?}{\partial #?}d#?+\frac{\partial #?}{\partial #?}d#?
+lib_jacobian	ژاکوبین	Jacobian	حسابان پیشرفته	\frac{\partial\left(u,v\right)}{\partial\left(x,y\right)}	\frac{\partial\left(#?,#?\right)}{\partial\left(#?,#?\right)}
+lib_laplacian	لاپلاسین	Laplacian	حسابان پیشرفته	\nabla^2 f	\nabla^2 #0
+lib_divergence	واگرایی	Divergence	حسابان پیشرفته	\nabla\cdot F	\nabla\cdot #0
+lib_curl	کرل	Curl	حسابان پیشرفته	\nabla\times F	\nabla\times #0
+lib_taylor	سری تیلور	Taylor series	حسابان پیشرفته	\sum_{n=0}^{\infty}\frac{f^{(n)}(a)}{n!}\left(x-a\right)^n	\sum_{n=0}^{\infty}\frac{#?}{n!}\left(#?-#?\right)^n
+lib_infiniteSum	سری نامتناهی	Infinite series	حسابان پیشرفته	\sum_{n=0}^{\infty}a_n	\sum_{#?=0}^{\infty} #0
+lib_infiniteProduct	ضرب نامتناهی	Infinite product	حسابان پیشرفته	\prod_{n=1}^{\infty}a_n	\prod_{#?=1}^{\infty} #0
+lib_supremum	سوپریمم	Supremum	حسابان پیشرفته	\sup_{x} f(x)	\sup_{#?} #0
+lib_infimum	اینفیمم	Infimum	حسابان پیشرفته	\inf_{x} f(x)	\inf_{#?} #0
+lib_fourier	تبدیل فوریه	Fourier transform	حسابان پیشرفته	\mathcal{F}\left[f\right]=\int_{-\infty}^{\infty}f(t)e^{-i\omega t}\,dt	\mathcal{F}\left[#0\right]=\int_{-\infty}^{\infty}#?\,d#?
+lib_laplace	تبدیل لاپلاس	Laplace transform	حسابان پیشرفته	\mathcal{L}\left[f\right]=\int_0^{\infty}f(t)e^{-st}\,dt	\mathcal{L}\left[#0\right]=\int_0^{\infty}#?\,d#?
+lib_columnVector	بردار ستونی	Column vector	جبر خطی و معادلات	\begin{pmatrix}x\\y\\z\end{pmatrix}	\begin{pmatrix}#?\\#?\\#?\end{pmatrix}
+lib_rowVector	بردار سطری	Row vector	جبر خطی و معادلات	\begin{pmatrix}x&y&z\end{pmatrix}	\begin{pmatrix}#?&#?&#?\end{pmatrix}
+lib_plainMatrix	ماتریس بدون قاب	Plain matrix	جبر خطی و معادلات	\begin{matrix}a&b\\c&d\end{matrix}	\begin{matrix}#?&#?\\#?&#?\end{matrix}
+lib_bracketMatrix	ماتریس کروشه‌ای	Bracket matrix	جبر خطی و معادلات	\begin{bmatrix}a&b\\c&d\end{bmatrix}	\begin{bmatrix}#?&#?\\#?&#?\end{bmatrix}
+lib_braceMatrix	ماتریس آکولادی	Brace matrix	جبر خطی و معادلات	\begin{Bmatrix}a&b\\c&d\end{Bmatrix}	\begin{Bmatrix}#?&#?\\#?&#?\end{Bmatrix}
+lib_verticalMatrix	دترمینان ۲×۲	Vertical matrix	جبر خطی و معادلات	\begin{vmatrix}a&b\\c&d\end{vmatrix}	\begin{vmatrix}#?&#?\\#?&#?\end{vmatrix}
+lib_doubleVerticalMatrix	ماتریس دو خط	Double bar matrix	جبر خطی و معادلات	\begin{Vmatrix}a&b\\c&d\end{Vmatrix}	\begin{Vmatrix}#?&#?\\#?&#?\end{Vmatrix}
+lib_smallMatrix	ماتریس کوچک	Small matrix	جبر خطی و معادلات	\begin{smallmatrix}a&b\\c&d\end{smallmatrix}	\begin{smallmatrix}#?&#?\\#?&#?\end{smallmatrix}
+lib_aligned	معادلات هم‌تراز	Aligned equations	جبر خطی و معادلات	\begin{aligned}a&=b\\c&=d\end{aligned}	\begin{aligned}#?&=#?\\#?&=#?\end{aligned}
+lib_gathered	معادلات زیر هم	Gathered equations	جبر خطی و معادلات	\begin{gathered}x=1\\y=2\end{gathered}	\begin{gathered}#?\\#?\end{gathered}
+lib_hermitian	الحاق هرمیتی	Hermitian adjoint	جبر خطی و معادلات	A^{\dagger}	{#@}^{\dagger}
+lib_trace	اثر ماتریس	Trace	جبر خطی و معادلات	\operatorname{tr}\left(A\right)	\operatorname{tr}\left(#0\right)
+lib_rank	رتبه ماتریس	Rank	جبر خطی و معادلات	\operatorname{rank}\left(A\right)	\operatorname{rank}\left(#0\right)
+lib_span	پوش خطی	Linear span	جبر خطی و معادلات	\operatorname{span}\left(v_1,v_2\right)	\operatorname{span}\left(#0\right)
+lib_eigen	معادله مقدار ویژه	Eigenvalue equation	جبر خطی و معادلات	Av=\lambda v	#? #?=\lambda #?
+lib_charpoly	چندجمله‌ای مشخصه	Characteristic polynomial	جبر خطی و معادلات	\det\left(A-\lambda I\right)	\det\left(#?-\lambda I\right)
+lib_conditionalMean	امید شرطی	Conditional expectation	آمار، احتمال و اقتصاد پیشرفته	\mathbb{E}\left[X\mid Y\right]	\mathbb{E}\left[#?\mid #?\right]
+lib_correlation	همبستگی	Correlation	آمار، احتمال و اقتصاد پیشرفته	\rho_{X,Y}=\frac{\operatorname{Cov}(X,Y)}{\sigma_X\sigma_Y}	\rho_{#?,#?}=\frac{\operatorname{Cov}(#?,#?)}{#? #?}
+lib_sampleMean	میانگین نمونه	Sample mean	آمار، احتمال و اقتصاد پیشرفته	\bar{x}=\frac{1}{n}\sum_{i=1}^{n}x_i	\bar{#?}=\frac{1}{#?}\sum_{i=1}^{#?}#?_i
+lib_sampleVariance	واریانس نمونه	Sample variance	آمار، احتمال و اقتصاد پیشرفته	s^2=\frac{1}{n-1}\sum_{i=1}^{n}\left(x_i-\bar{x}\right)^2	s^2=\frac{1}{#?-1}\sum_{i=1}^{#?}\left(#?_i-\bar{#?}\right)^2
+lib_bayes	قضیه بیز	Bayes rule	آمار، احتمال و اقتصاد پیشرفته	P(A\mid B)=\frac{P(B\mid A)P(A)}{P(B)}	P(#?\mid #?)=\frac{P(#?\mid #?)P(#?)}{P(#?)}
+lib_binomialDist	توزیع دوجمله‌ای	Binomial distribution	آمار، احتمال و اقتصاد پیشرفته	\operatorname{Bin}\left(n,p\right)	\operatorname{Bin}\left(#?,#?\right)
+lib_poisson	توزیع پواسون	Poisson distribution	آمار، احتمال و اقتصاد پیشرفته	\operatorname{Pois}\left(\lambda\right)	\operatorname{Pois}\left(#0\right)
+lib_bernoulli	توزیع برنولی	Bernoulli distribution	آمار، احتمال و اقتصاد پیشرفته	\operatorname{Bern}\left(p\right)	\operatorname{Bern}\left(#0\right)
+lib_uniformDist	توزیع یکنواخت	Uniform distribution	آمار، احتمال و اقتصاد پیشرفته	\operatorname{U}\left(a,b\right)	\operatorname{U}\left(#?,#?\right)
+lib_lognormal	توزیع لگ نرمال	Lognormal distribution	آمار، احتمال و اقتصاد پیشرفته	\operatorname{LogN}\left(\mu,\sigma^2\right)	\operatorname{LogN}\left(#?,#?\right)
+lib_likelihood	تابع درست‌نمایی	Likelihood	آمار، احتمال و اقتصاد پیشرفته	\mathcal{L}\left(\theta\right)=\prod_{i=1}^{n}f(x_i;\theta)	\mathcal{L}\left(#?\right)=\prod_{i=1}^{#?}#?
+lib_logLikelihood	لگاریتم درست‌نمایی	Log likelihood	آمار، احتمال و اقتصاد پیشرفته	\ell\left(\theta\right)=\sum_{i=1}^{n}\log f(x_i;\theta)	\ell\left(#?\right)=\sum_{i=1}^{#?}\log #?
+lib_confidence	فاصله اطمینان	Confidence interval	آمار، احتمال و اقتصاد پیشرفته	\bar{x}\pm z\frac{s}{\sqrt{n}}	#?\pm #?\frac{#?}{\sqrt{#?}}
+lib_zscore	نمره استاندارد	Z score	آمار، احتمال و اقتصاد پیشرفته	z=\frac{x-\mu}{\sigma}	z=\frac{#?-#?}{#?}
+lib_tstat	آماره t	T statistic	آمار، احتمال و اقتصاد پیشرفته	t=\frac{\bar{x}-\mu}{s/\sqrt{n}}	t=\frac{#?-#?}{#?/\sqrt{#?}}
+lib_ols	تخمین حداقل مربعات	OLS estimator	آمار، احتمال و اقتصاد پیشرفته	\hat{\beta}=\left(X^{T}X\right)^{-1}X^{T}y	\hat{\beta}=\left(#?^{T}#?\right)^{-1}#?^{T}#?
+lib_residual	باقیمانده رگرسیون	Regression residual	آمار، احتمال و اقتصاد پیشرفته	\hat{\varepsilon}=y-\hat{y}	\hat{#?}=#?-\hat{#?}
+lib_utility	تابع مطلوبیت	Utility function	آمار، احتمال و اقتصاد پیشرفته	U\left(x,y\right)	U\left(#?,#?\right)
+lib_budget	محدودیت بودجه	Budget constraint	آمار، احتمال و اقتصاد پیشرفته	\sum_{i=1}^{n}p_i x_i=m	\sum_{i=1}^{#?}#?_i#?_i=#?
+lib_mrs	نرخ نهایی جانشینی	Marginal rate of substitution	آمار، احتمال و اقتصاد پیشرفته	\operatorname{MRS}=\frac{\partial U/\partial x}{\partial U/\partial y}	\operatorname{MRS}=\frac{\partial #?/\partial #?}{\partial #?/\partial #?}
+lib_profit	سود	Profit	آمار، احتمال و اقتصاد پیشرفته	\pi\left(q\right)=R(q)-C(q)	\pi\left(#?\right)=#?-#?
+lib_compound	بهره مرکب	Compound interest	آمار، احتمال و اقتصاد پیشرفته	FV=PV\left(1+r\right)^t	#?=#?\left(1+#?\right)^{#?}
+lib_npv	ارزش فعلی خالص	Net present value	آمار، احتمال و اقتصاد پیشرفته	\operatorname{NPV}=\sum_{t=1}^{T}\frac{C_t}{(1+r)^t}-I_0	\operatorname{NPV}=\sum_{t=1}^{#?}\frac{#?_t}{(1+#?)^t}-#?
+lib_gammaFunction	تابع گاما	Gamma function	توابع تحلیلی و فیزیک	\Gamma\left(z\right)	\Gamma\left(#0\right)
+lib_zetaFunction	تابع زتا	Zeta function	توابع تحلیلی و فیزیک	\zeta\left(s\right)	\zeta\left(#0\right)
+lib_betaFunction	تابع بتا	Beta function	توابع تحلیلی و فیزیک	B\left(x,y\right)	B\left(#?,#?\right)
+lib_bessel	تابع بسل	Bessel function	توابع تحلیلی و فیزیک	J_{\nu}\left(x\right)	J_{#?}\left(#0\right)
+lib_legendre	چندجمله‌ای لژاندر	Legendre polynomial	توابع تحلیلی و فیزیک	P_n\left(x\right)	P_{#?}\left(#0\right)
+lib_hermite	چندجمله‌ای هرمیت	Hermite polynomial	توابع تحلیلی و فیزیک	H_n\left(x\right)	H_{#?}\left(#0\right)
+lib_errorFunction	تابع خطا	Error function	توابع تحلیلی و فیزیک	\operatorname{erf}\left(x\right)	\operatorname{erf}\left(#0\right)
+lib_signFunction	تابع علامت	Sign function	توابع تحلیلی و فیزیک	\operatorname{sgn}\left(x\right)	\operatorname{sgn}\left(#0\right)
+lib_sinc	تابع سینک	Sinc function	توابع تحلیلی و فیزیک	\operatorname{sinc}\left(x\right)	\operatorname{sinc}\left(#0\right)
+lib_inverseHyperbolic	معکوس هایپربولیک	Inverse hyperbolic sine	توابع تحلیلی و فیزیک	\operatorname{arsinh}\left(x\right)	\operatorname{arsinh}\left(#0\right)
+lib_arcosh	آرک کسینوس هایپربولیک	Inverse hyperbolic cosine	توابع تحلیلی و فیزیک	\operatorname{arcosh}\left(x\right)	\operatorname{arcosh}\left(#0\right)
+lib_artanh	آرک تانژانت هایپربولیک	Inverse hyperbolic tangent	توابع تحلیلی و فیزیک	\operatorname{artanh}\left(x\right)	\operatorname{artanh}\left(#0\right)
+lib_sech	سکانت هایپربولیک	Hyperbolic secant	توابع تحلیلی و فیزیک	\operatorname{sech}\left(x\right)	\operatorname{sech}\left(#0\right)
+lib_csch	کسکانت هایپربولیک	Hyperbolic cosecant	توابع تحلیلی و فیزیک	\operatorname{csch}\left(x\right)	\operatorname{csch}\left(#0\right)
+lib_ket	کت دیراک	Dirac ket	توابع تحلیلی و فیزیک	\left\lvert \psi\right\rangle	\left\lvert #0\right\rangle
+lib_bra	برای دیراک	Dirac bra	توابع تحلیلی و فیزیک	\left\langle \psi\right\rvert	\left\langle #0\right\rvert
+lib_braKet	ضرب داخلی دیراک	Bra-ket	توابع تحلیلی و فیزیک	\left\langle \phi\mid \psi\right\rangle	\left\langle #?\mid #?\right\rangle
+lib_commutator	جابجایی‌گر	Commutator	توابع تحلیلی و فیزیک	\left[A,B\right]	\left[#?,#?\right]
+lib_antiCommutator	پادجابجایی‌گر	Anticommutator	توابع تحلیلی و فیزیک	\left\{A,B\right\}	\left\{#?,#?\right\}
+lib_unit	واحد فیزیکی	Physical unit	توابع تحلیلی و فیزیک	\mathrm{kg}	\mathrm{#?}
+lib_scientificNotation	نماد علمی	Scientific notation	توابع تحلیلی و فیزیک	3\times10^{8}	#?\times10^{#?}
+lib_isotope	ایزوتوپ	Isotope	توابع تحلیلی و فیزیک	{}^{14}_{6}\mathrm{C}	{}^{#?}_{#?}\mathrm{#?}
+lib_charge	یون و بار الکتریکی	Ion charge	توابع تحلیلی و فیزیک	\mathrm{Na}^{+}	\mathrm{#?}^{#?}
+lib_implication	استلزام منطقی	Implication	منطق و ریاضیات گسسته	P\Rightarrow Q	#?\Rightarrow #?
+lib_biconditional	هم‌ارزی منطقی	Biconditional	منطق و ریاضیات گسسته	P\Leftrightarrow Q	#?\Leftrightarrow #?
+lib_quantifierAll	کمیت‌گذار همگانی	Universal quantifier	منطق و ریاضیات گسسته	\forall x\in A,\quad P(x)	\forall #?\in #?,\quad #?
+lib_quantifierExists	کمیت‌گذار وجودی	Existential quantifier	منطق و ریاضیات گسسته	\exists x\in A,\quad P(x)	\exists #?\in #?,\quad #?
+lib_cartesianProduct	ضرب دکارتی	Cartesian product	منطق و ریاضیات گسسته	A\times B	#?\times #?
+lib_powerSet	مجموعه توانی	Power set	منطق و ریاضیات گسسته	\mathcal{P}\left(A\right)	\mathcal{P}\left(#0\right)
+lib_cardinality	کاردینال مجموعه	Cardinality	منطق و ریاضیات گسسته	\left\lvert A\right\rvert	\left\lvert #0\right\rvert
+lib_permutations	جایگشت	Permutations	منطق و ریاضیات گسسته	\frac{n!}{\left(n-k\right)!}	\frac{#?!}{\left(#?-#?\right)!}
+lib_multinomial	ضریب چندجمله‌ای	Multinomial coefficient	منطق و ریاضیات گسسته	\frac{n!}{k_1!k_2!k_3!}	\frac{#?!}{#?!#?!#?!}
+lib_gcdPair	بزرگترین مقسوم علیه مشترک دو عدد	GCD of two values	منطق و ریاضیات گسسته	\gcd\left(a,b\right)	\gcd\left(#?,#?\right)
+lib_lcm	کوچکترین مضرب مشترک	Least common multiple	منطق و ریاضیات گسسته	\operatorname{lcm}\left(a,b\right)	\operatorname{lcm}\left(#?,#?\right)
+lib_functionMap	نگاشت تابع	Function mapping	منطق و ریاضیات گسسته	f:A\to B	#?:#?\to #?
+lib_sequence	دنباله	Sequence	منطق و ریاضیات گسسته	\left(a_n\right)_{n=1}^{\infty}	\left(#?_n\right)_{n=1}^{\infty}
+lib_recurrence	رابطه بازگشتی	Recurrence	منطق و ریاضیات گسسته	a_n=a_{n-1}+a_{n-2}	#?_{n}=#?

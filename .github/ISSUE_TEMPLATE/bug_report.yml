@@ -1,0 +1,20 @@
+name: Bug report
+description: Report a reproducible LTX Math problem
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Use synthetic mathematics, never private messages or credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Telegram version, device, OS, language and theme
