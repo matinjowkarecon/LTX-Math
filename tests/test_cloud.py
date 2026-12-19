@@ -21,12 +21,12 @@ class DB:
     def prepare(self,sql):return Statement(self.db,sql)
 class Req:
     def __init__(self,path,data=None,headers=None,method='POST'):
-        self.url='https://ltx-math.example.invalid'+path;self.data=data;self.headers=headers or {};self.method=method
+        self.url='https://ltx-math-private.matinjowkar8.workers.dev'+path;self.data=data;self.headers=headers or {};self.method=method
     async def text(self):return self.data if isinstance(self.data,str) else json.dumps(self.data)
 class CloudTest(unittest.IsolatedAsyncioTestCase):
     async def asyncSetUp(self):
         self.db=DB();self.store=entry.Store(self.db);await entry.schema(self.db);await self.store.set_username('ltxmathbot');self.calls=[]
-        self.worker=entry.Default();self.worker.env=types.SimpleNamespace(DB=self.db,BOT_TOKEN='123:fake-token',OPERATOR_KEY='x'*40,ALLOWED_USERS='42',BOT_USERNAME='ltxmathbot',BASE_URL='https://ltx-math.example.invalid')
+        self.worker=entry.Default();self.worker.env=types.SimpleNamespace(DB=self.db,BOT_TOKEN='123:fake-token',OPERATOR_KEY='x'*40,ALLOWED_USERS='42',BASE_URL='https://example.invalid',BOT_USERNAME='ltxmathbot')
         async def fake_api(token,method,**payload):
             self.calls.append((method,payload));return {'username':'ltxmathbot'} if method=='getMe' else {'url':self.worker.env.BASE_URL+'/telegram/webhook'} if method=='getWebhookInfo' else True
         self.old=entry.api;entry.api=fake_api

@@ -1,4 +1,4 @@
-"""Cloud transport for LTX Math; no permanent message history."""
+"""Cloud transport for the private LTX Math pilot; no permanent message history."""
 import json, hmac, hashlib, re, time, secrets
 from urllib.parse import urlsplit, parse_qs
 from workers import WorkerEntrypoint, Response, fetch
@@ -38,12 +38,7 @@ def config(env):
     token=envstr(env,'BOT_TOKEN');key=envstr(env,'OPERATOR_KEY');base=envstr(env,'BASE_URL')
     allowed=configured_users(envstr(env,'ALLOWED_USERS'))
     username=envstr(env,'BOT_USERNAME')
-    parsed=urlsplit(base)
-    if (not re.fullmatch(r'\d+:[A-Za-z0-9_-]+',token) or len(key)<32 or not allowed
-        or not re.fullmatch(r'[A-Za-z0-9_]{5,32}',username)
-        or parsed.scheme!='https' or not parsed.hostname or parsed.username or parsed.password
-        or parsed.path or parsed.query or parsed.fragment or base!=f'https://{parsed.netloc}'):
-        raise ValueError('Configuration missing')
+    if not re.fullmatch(r'\d+:[A-Za-z0-9_-]+',token) or len(key)<32 or not allowed or not re.fullmatch(r'https://[A-Za-z0-9]+(?:[.-][A-Za-z0-9]+)*',base) or not re.fullmatch(r'[A-Za-z0-9_]{5,32}',username):raise ValueError('Configuration missing')
     return token,key,base,PublicUsers()
 
 def unique(pairs):
@@ -196,12 +191,12 @@ class Default(WorkerEntrypoint):
     async def scheduled(self,controller,env,ctx):await cleanup(self.env.DB)
     async def fetch(self,request):
         path=urlsplit(request.url).path
-        if request.method=='GET' and path=='/health':return reply({'ok':True,'mode':'public-cloud'})
+        if request.method=='GET' and path=='/health':return reply({'ok':True,'mode':'private-cloud-candidate'})
         if request.method=='GET' and path=='/operator/setup':return Response(SETUP,headers={**HEADERS,'Content-Type':'text/html; charset=utf-8'})
         if request.method=='GET' and path=='/operator/status':return Response(STATUS_FORM,headers={**HEADERS,'Content-Type':'text/html; charset=utf-8'})
         if request.method!='POST' or path not in ('/operator/setup','/operator/status','/telegram/webhook','/api/open','/api/preview','/api/draft','/api/bootstrap','/api/prepared'):return reply({'error':'Not found'},404)
         try:token,key,base,allowed=config(self.env)
-        except (ValueError,TypeError):return reply({'error':'Service not configured'},503)
+        except (ValueError,TypeError):return reply({'error':'Private pilot not configured'},503)
         store=Store(self.env.DB)
         try:
             if path in ('/operator/setup','/operator/status'):

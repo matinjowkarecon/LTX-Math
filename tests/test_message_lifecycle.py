@@ -66,7 +66,7 @@ class LifecycleTest(unittest.IsolatedAsyncioTestCase):
     async def test_clear_scoped(self):
         mid=await self.sent();other=await self.store.put('draft',99,{'x':1});await self.push('/cleardrafts confirm',2);self.assertIsNone(await self.store.get('sent',sent_key(42,mid)));self.assertIsNotNone(await self.store.get('draft',other));self.assertEqual(self.db.db.execute("SELECT count(*) FROM ltx_temp WHERE uid='42' AND kind IN ('ticket','draft','sent')").fetchone()[0],0)
     async def test_language_persists_and_resets(self):
-        await self.push('/language en');self.assertEqual(await self.store.language(42,'fa'),'en');await self.push('/help',2);self.assertIn('Reply',self.calls[-1][1]['text']);await self.push('/language auto',3);self.assertEqual(await self.store.language(42,'fa'),'fa')
+        await self.push('/language en');self.assertEqual(await self.store.language(42,'fa'),'en');await self.push('/help',2);self.assertIn('LTX Math help',self.calls[-1][1]['text']);self.assertIn('ltx:tutorial',str(self.calls[-1][1]['reply_markup']));await self.push('/language auto',3);self.assertEqual(await self.store.language(42,'fa'),'fa')
     async def test_sent_cap(self):
         for i in range(1,23):await self.store.remember_sent(42,sent_key(42,i),{'source':'x','payload':{}})
         self.assertEqual(self.db.db.execute("SELECT count(*) FROM ltx_temp WHERE kind='sent'").fetchone()[0],20);self.assertIsNone(await self.store.get('sent','42:1'))

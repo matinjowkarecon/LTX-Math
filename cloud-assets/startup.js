@@ -163,14 +163,14 @@ async function loadFullEditor(){
   if(active)await yieldInitialPaint();
   try{performance.mark('ltx-full-assets-start')}catch{}
   // Preload the app while its dependencies download. Execution is still ordered.
-  const preload=document.createElement('link');preload.rel='preload';preload.as='script';preload.href='/app.js?v=24audit12';document.head.appendChild(preload);
+  const preload=document.createElement('link');preload.rel='preload';preload.as='script';preload.href='/app.js?v=24docfix1';document.head.appendChild(preload);
   const full=asset('link',{rel:'stylesheet',href:'/style.css?v=24audit12'});
   const bridge=loadScript('https://telegram.org/js/telegram-web-app.js').then(()=>{
    if(active)try{const tg=window.Telegram?.WebApp;tg?.ready?.();tg?.expand?.();if(dirty)tg?.enableClosingConfirmation?.();}catch{}
   }).catch(()=>{}); // Existing ticket flow remains usable if the optional bridge fails.
   const structure=loadScript('/structure.js'),palette=loadScript('/palette.js'),core=loadScript('/vendor/ltx-libraries-ee4a257430bf1abf48f6/editor-core-7f3eb1ca3463c941.js');
   await Promise.all([full,bridge,structure,palette,core]);
-  await loadScript('/app.js?v=24audit12');preload.remove();
+  await loadScript('/app.js?v=24docfix1');preload.remove();
   $('options').inert=false;try{performance.mark('ltx-full-assets-ready')}catch{}
  }catch{
   // Do not re-execute partly initialized scripts. Retain the native draft and

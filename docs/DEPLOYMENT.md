@@ -40,3 +40,7 @@ The template is a portable example, not a byte-for-byte export of the original d
 ## No production changes
 
 GitHub publication neither deploys a Worker nor changes a webhook. CI is offline only. Keep real deployment configuration, receipts, local database, session exports and credentials private.
+
+## Final DocFix publication boundary
+
+The public repository uses portable environment-based origin and bot-identity validation in `src/entry.py`, rather than the production-specific origin and bot name. The final DocFix asset hashes and Telegram UX source correspond to the release receipt; the portable entry point is intentionally not byte-identical to production. Offline tests do not establish live deployment equivalence for that entry point.

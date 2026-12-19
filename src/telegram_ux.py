@@ -87,21 +87,45 @@ assert len(WIDGET.encode())<=32768 and len(zlib.compress(WIDGET.encode(),9))<=40
 
 async def menu(store,api,token,base,uid,lang,page='home',message_id=None):
     name=await store.username();t=lambda fa,en:tr(lang,fa,en)
-    labels={'home':t('درود! ریاضی را در خود تلگرام بنویس؛ بدون نیاز به LaTeX یا Premium.','Write mathematics in Telegram without needing LaTeX or Premium.'), 'help':t('در هر چت @'+name+' را بنویس. برای فرمول سریع =x^2 یا =1/2 را امتحان کن. برای پیام بلند ویرایشگر را باز کن. برای پیام علمی بات در همین چت خصوصی، در Reply از /source، /reuse، /duplicate ، /edit ، /versions ، /formula ، /block یا /replymath استفاده کن.','Type @'+name+' in a chat. Try =x^2 or =1/2 for quick math. Open the composer for longer messages. Reply to a scientific bot message in this private chat with /source, /reuse, /duplicate, /edit, /versions, /formula, /block or /replymath.'), 'privacy':t('بات فقط درخواست‌های ارسال‌شده به خودش را پردازش می‌کند. پیش‌نویس موقت پس از یک ساعت منقضی می‌شود. سورس و حداکثر چهار نسخهٔ پیشین پیام‌های علمی چت خصوصی نیز موقت‌اند. فقط انتخاب زبان به‌صورت پایدار نگهداری می‌شود. تاریخچهٔ گروه خوانده نمی‌شود.','The bot processes requests addressed to it. Temporary drafts expire after one hour. Private scientific message source and up to four prior revisions are also temporary. Only the explicit language preference persists. Group history is not read.'), 'settings':t('زبان: /language fa ، /language en یا /language auto. تنظیمات محیط ریاضی در خود ویرایشگر است. برای حذف پیش‌نویس موقت سرور: /cleardrafts.','Language: /language fa, /language en or /language auto. Composer preferences are in the editor. To remove temporary server drafts: /cleardrafts.'),'feedback':t('برای گزارش مشکل، نسخهٔ تلگرام و مراحل بازتولید را برای مالک بات بفرست؛ اطلاعات خصوصی را حذف کن.','Send the owner your Telegram version and reproduction steps; remove private content.'),'examples':t('نمونه: =x^2 ، =1/2 ، =sqrt(x) یا $x^2$ در متن. برای نمونهٔ واقعی /sample را بفرست.','Examples: =x^2, =1/2, =sqrt(x), or $x^2$ within prose. /sample displays a native example.')}
     default=await store.preference(uid,'method','visual')
     management=await store.preference(uid,'management','on')
-    if page=='home' and await store.preference(uid,'seen','')=='yes':labels['home']=t('آمادهٔ نوشتن ریاضی هستی؟ مسیر دلخواهت را انتخاب کن.','Ready to write mathematics? Choose a route.')
-    if page=='settings':labels['settings']+=t(f'\nروش پیش‌فرض: {default} · مدیریت پیام: {management}\n/method visual یا /method latex\n/management on یا /management off (حذف سورس‌های موقت)',f'\nDefault: {default} · Management: {management}\n/method visual or /method latex\n/management on or /management off (clears tracked sources)')
-    if page=='privacy':labels['privacy']=t('بات فقط درخواست‌های خودش را پردازش می‌کند. پیش‌نویس و سورس پیام‌های ثبت‌شده حداکثر یک ساعت نگهداری می‌شود. زبان، روش پیش‌فرض، تنظیم مدیریت پیام و نشانگر اولین استفاده پایدارند. شمارندهٔ روزانهٔ نتیجهٔ درخواست‌ها بدون متن یا شناسهٔ کاربر ثبت می‌شود. /management off سورس‌های ثبت‌شده را حذف می‌کند. /cleardrafts confirm پیش‌نویس‌های موقت را حذف می‌کند.','Only addressed requests are processed. Drafts and tracked source expire after one hour. Language, default method, management setting and a first-use marker persist. Daily aggregate outcome counts contain no text or user ID. /management off clears tracked sources. /cleardrafts confirm clears temporary server drafts.')
-    url=base+'/?ticket='+await store.put('ticket',uid,'=' if default=='latex' else '')
-    rows=[[{'text':t('ریاضی بنویس','Write math'),'web_app':{'url':url}}],[{'text':t('استفاده در گفتگو','Use in chat'),'switch_inline_query':''}]]
-    if page=='home':rows += [[{'text':t('راهنما','Help'),'callback_data':'ltx:help'},{'text':t('نمونه‌ها','Examples'),'callback_data':'ltx:examples'}],[{'text':t('تنظیمات','Settings'),'callback_data':'ltx:settings'},{'text':t('حریم خصوصی','Privacy'),'callback_data':'ltx:privacy'}]]
-    else:rows += [[{'text':t('صفحه اصلی','Home'),'callback_data':'ltx:home'}]]
-    if page=='examples':rows.append([{'text':t('سند علمی نمونه','Scientific document example'),'web_app':{'url':base+'/?ticket='+await store.put('ticket',uid,EXAMPLE)}}])
-    if page in ('home','examples'):rows.append([{'text':t('نمونهٔ واقعی ریاضی','Native math example'),'callback_data':'ltx:sample'}])
-    if page=='settings':rows.extend([[{'text':t('تصویری','Visual'),'callback_data':'ltx:method_visual'},{'text':'LaTeX','callback_data':'ltx:method_latex'}],[{'text':t('مدیریت روشن','Management on'),'callback_data':'ltx:management_on'}]])
-    if page=='feedback':labels['feedback']+=t('\nبرای ثبت شمارش خطای فنی بدون محتوا: /feedback keyboard ، /feedback delivery یا /feedback other.','\nTo count a technical issue without content: /feedback keyboard, /feedback delivery or /feedback other.')
+    def button(fa,en,action):return {'text':t(fa,en),'callback_data':'ltx:'+action}
+    def row(fa,en,action):return [button(fa,en,action)]
+    def selected(label,active):return ('✓ ' if active else '')+label
+    home=row('بازگشت به صفحه اصلی','Back to home','home')
+    back=row('بازگشت به راهنما','Back to help','help')
+    docs='https://github.com/matinjowkarecon/LTX-Math/blob/main/docs/'
+    labels={
+      'home':t('درود! به LTX Math خوش آمدی.\n\nریاضی را رایگان و بدون نیاز به Premium یا دانش LaTeX در تلگرام بنویس.\n\n\u200f• ویرایشگر بصری و صفحه‌کلید ریاضی\n\u200f• کتابخانهٔ نمادها، توابع و ساختارها\n\u200f• نگارش مستقیم با LaTeX و ترکیب متن و فرمول\n\u200f• ارسال در گفتگوهای شخصی و گروهی\n\nبرای شروع «ریاضی بنویس» را انتخاب کن؛ برای نوشتن مستقیم در گفتگو از @'+name+' استفاده کن.','Welcome to LTX Math.\n\nWrite mathematics in Telegram for free, without Premium or prior LaTeX knowledge.\n\n• Visual editor and math keyboard\n• Library of symbols, functions and structures\n• Direct LaTeX and mixed text and formulas\n• Send in private chats and groups\n\nChoose Write math to begin, or use @'+name+' directly in a chat.'),
+      'help':t('راهنمای LTX Math\n\nآموزش کوتاه، نمونه‌های علمی، مستندات و حریم خصوصی.','LTX Math help\n\nQuick instructions, scientific examples, documentation and privacy.'),
+      'tutorial':t('آموزش استفاده\n\n۱. «ریاضی بنویس» را بزن و فرمول را در ویرایشگر بساز.\n۲. در گفتگو @'+name+' و سپس =x^2 یا =1/2 را وارد کن و نتیجه را انتخاب کن.\n۳. برای متن همراه فرمول، از $x^2$ در متن استفاده کن.\n\nدر پاسخ به پیام علمی بات در چت خصوصی: /source ، /reuse ، /duplicate ، /edit ، /versions ، /formula ، /block ، /replymath.','Getting started\n\n1. Choose Write math and compose a formula.\n2. In a chat, type @'+name+' followed by =x^2 or =1/2 and select a result.\n3. Use $x^2$ within prose for mixed messages.\n\nReply to a scientific bot message in private with /source, /reuse, /duplicate, /edit, /versions, /formula, /block or /replymath.'),
+      'examples':t('نمونه‌های علمی\n\nتوان: =x^2\nکسر: =1/2\nریشه: =sqrt(x)\nمتن و فرمول: تابع $x^2$\n\nنمونهٔ واقعی انتگرال یا سند علمی را باز کن.','Scientific examples\n\nPower: =x^2\nFraction: =1/2\nRoot: =sqrt(x)\nMixed text: Function $x^2$\n\nView a native integral or open a scientific document.'),
+      'privacy':t('حریم خصوصی\n\nبات فقط درخواست‌های خطاب به خودش را پردازش می‌کند. پیش‌نویس و سورس ثبت‌شده حداکثر یک ساعت نگهداری می‌شوند. زبان، روش پیش‌فرض، تنظیم مدیریت پیام و نشانگر اولین استفاده پایدارند. شمارندهٔ روزانه بدون متن یا شناسهٔ کاربر ثبت می‌شود.\n\nخاموش کردن مدیریت پیام سورس‌های ثبت‌شده را حذف می‌کند. /cleardrafts confirm پیش‌نویس‌ها و سورس‌های موقت سرور را حذف می‌کند.','Privacy\n\nOnly addressed requests are processed. Drafts and tracked sources expire after one hour. Language, default method, management setting and first-use marker persist. Daily aggregate counts contain no text or user ID.\n\nTurning management off clears tracked sources. /cleardrafts confirm removes temporary server drafts and sources.'),
+      'settings':t('تنظیمات\n\nزبان نمایش، روش پیش‌فرض ورود و مدیریت پیام را انتخاب کن. خاموش کردن مدیریت پیام سورس‌های ثبت‌شده را حذف می‌کند. تنظیمات ویرایشگر در خود ویرایشگر قرار دارند.','Settings\n\nChoose display language, default entry method and message management. Turning management off clears tracked sources. Composer settings are in the editor.'),
+      'feedback':t('برای گزارش مشکل، نسخهٔ تلگرام و مراحل بازتولید را برای مالک بات بفرست؛ اطلاعات خصوصی را حذف کن.\n/feedback keyboard ، /feedback delivery یا /feedback other','Send the owner your Telegram version and reproduction steps; remove private content.\n/feedback keyboard, /feedback delivery or /feedback other')}
+    if page=='home':
+        url=base+'/?ticket='+await store.put('ticket',uid,'=' if default=='latex' else '')
+        rows=[[{'text':t('ریاضی بنویس','Write math'),'web_app':{'url':url}}],[{'text':t('استفاده در گفتگو','Use in chat'),'switch_inline_query':''}],[button('راهنما','Help','help'),button('تنظیمات','Settings','settings')]]
+    elif page=='help':
+        rows=[row('آموزش استفاده','Getting started','tutorial'),row('نمونه‌ها','Examples','examples'),[{'text':t('راهنمای جامع','Full guide'),'url':docs+('LTX-Math-Guide-FA.pdf' if lang=='fa' else 'LTX-Math-Guide-EN.pdf')}],row('حریم خصوصی','Privacy','privacy'),home]
+    elif page=='examples':
+        rows=[row('نمونهٔ واقعی انتگرال','Native integral example','sample'),[{'text':t('سند علمی نمونه','Scientific document example'),'web_app':{'url':base+'/?ticket='+await store.put('ticket',uid,EXAMPLE)}}],back]
+    elif page=='settings':
+        language=await store.language(uid,'auto')
+        rows=[[button(selected('فارسی',language=='fa'),selected('Persian',language=='fa'),'language_fa'),button(selected('English',language=='en'),selected('English',language=='en'),'language_en'),button(selected('خودکار',language=='auto'),selected('Auto',language=='auto'),'language_auto')],[button(selected('تصویری',default=='visual'),selected('Visual',default=='visual'),'method_visual'),button(selected('LaTeX',default=='latex'),selected('LaTeX',default=='latex'),'method_latex')],row(t('مدیریت پیام: روشن','Management: on') if management=='on' else 'مدیریت پیام: خاموش', 'Management: on' if management=='on' else 'Management: off','management_confirm' if management=='on' else 'management_on'),home]
+    elif page=='management_confirm':
+        labels[page]=t('مدیریت پیام خاموش شود؟ سورس‌های موقت ثبت‌شده حذف می‌شوند. پیام‌های ارسال‌شده باقی می‌مانند.','Turn message management off? Tracked temporary sources will be cleared. Sent messages remain.')
+        rows=[row('خاموش کردن','Turn off','management_off'),row('انصراف','Cancel','settings')]
+    else:rows=[back if page in ('tutorial','privacy') else home]
     payload={'chat_id':uid,'text':labels[page],'reply_markup':{'inline_keyboard':rows}}
+    if page in ('home','help'):
+        credit=t('توسعه‌یافته توسط متین جوکار','Developed by Matin Jowkar')
+        author=t('متین جوکار','Matin Jowkar')
+        payload['text']+='\n\n'+credit
+        units=lambda text:len(text.encode('utf-16-le'))//2
+        offset=units(payload['text'])-units(credit)
+        payload['entities']=[{'type':'italic','offset':offset,'length':units(credit)},{'type':'text_link','offset':offset+units(credit[:credit.index(author)]),'length':units(author),'url':'https://matinjowkar.econ.work/'}]
+        payload['link_preview_options']={'is_disabled':True}
     if message_id is not None:await api(token,'editMessageText',message_id=message_id,**payload)
     else:await api(token,'sendMessage',**payload)
     if page=='home':await store.set_preference(uid,'seen','yes')
@@ -130,13 +154,19 @@ async def route_extra(update,store,api,token,base,allowed):
             await callback_demo(q,store,api,token,base,allowed,compile_input);return True
         u=q.get('from',{});uid=u.get('id');m=q.get('message') or {};chat=m.get('chat') or {};data=q.get('data','');qid=q.get('id')
         if not isinstance(qid,str):return True
-        valid=uid in allowed and chat.get('type')=='private' and chat.get('id')==uid and type(m.get('message_id')) is int and data in {'ltx:'+x for x in ('home','help','examples','privacy','settings','sample','method_visual','method_latex','management_on')}
+        valid=uid in allowed and chat.get('type')=='private' and chat.get('id')==uid and type(m.get('message_id')) is int and data in {'ltx:'+x for x in ('home','help','examples','privacy','settings','sample','method_visual','method_latex','management_on','management_off','management_confirm','tutorial','language_fa','language_en','language_auto')}
         await api(token,'answerCallbackQuery',callback_query_id=qid,**({} if valid else {'text':'Unavailable'}))
         if valid:
             lang=await store.language(uid,locale(u));action=data[4:]
             if action=='sample':await api(token,'sendRichMessage',chat_id=uid,rich_message=compile_input(r'$$\int_0^1 x^2\,dx=\frac{1}{3}$$')['payload'])
-            elif action.startswith('method_') or action=='management_on':
-                key,value=action.split('_',1);await store.set_preference(uid,key,value);await menu(store,api,token,base,uid,lang,'settings',m['message_id'])
+            elif action.startswith('language_'):
+                choice=action.split('_',1)[1]
+                if await store.language(uid,'auto')==choice:return True
+                await store.set_language(uid,choice);lang=await store.language(uid,locale(u));await menu(store,api,token,base,uid,lang,'settings',m['message_id'])
+            elif action.startswith('method_') or action in ('management_on','management_off'):
+                key,value=action.split('_',1)
+                if await store.preference(uid,key,'visual' if key=='method' else 'on')==value:return True
+                await store.set_preference(uid,key,value);await menu(store,api,token,base,uid,lang,'settings',m['message_id'])
             else:await menu(store,api,token,base,uid,lang,action,m['message_id'])
         return True
     if 'message' not in update:return False

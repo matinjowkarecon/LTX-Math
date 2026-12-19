@@ -20,9 +20,9 @@ class Integration(unittest.IsolatedAsyncioTestCase):
     async def status(self,key='x'*40,origin=None):
         return await self.call('/operator/status','key='+key,{'content-type':'application/x-www-form-urlencoded','origin':origin or self.worker.env.BASE_URL})
     async def test_method_default(self):
-        await self.private('/method latex');url=self.calls[-1][1]['reply_markup']['inline_keyboard'][0][0]['web_app']['url'];self.assertEqual((await self.store.get('ticket',url.split('=')[-1]))[1],'=')
-        await self.private('/math',2);url=self.calls[-1][1]['reply_markup']['inline_keyboard'][0][0]['web_app']['url'];self.assertEqual((await self.store.get('ticket',url.split('=')[-1]))[1],'')
-        await self.private('/method visual',3);self.assertEqual(await self.store.preference(42,'method',''),'visual')
+        await self.private('/method latex');self.assertEqual(await self.store.preference(42,'method',''),'latex');self.assertIn('Settings',self.calls[-1][1]['text']);await self.private('/start',2);url=self.calls[-1][1]['reply_markup']['inline_keyboard'][0][0]['web_app']['url'];self.assertEqual((await self.store.get('ticket',url.split('=')[-1]))[1],'=')
+        await self.private('/math',3);url=self.calls[-1][1]['reply_markup']['inline_keyboard'][0][0]['web_app']['url'];self.assertEqual((await self.store.get('ticket',url.split('=')[-1]))[1],'')
+        await self.private('/method visual',4);self.assertEqual(await self.store.preference(42,'method',''),'visual')
     async def test_method_invalid(self):
         await self.private('/method secret');self.assertEqual(await self.store.preference(42,'method','visual'),'visual')
     async def test_preference_owner(self):
@@ -35,7 +35,7 @@ class Integration(unittest.IsolatedAsyncioTestCase):
         async def fake(token,method,**kw):self.calls.append((method,kw));return {'chat':{'id':42,'type':'private'},'message_id':13}
         entry.api=fake;await self.private('=1/2');self.assertIsNone(await self.store.get('sent','42:13'));self.assertEqual(self.calls[-1][0],'sendRichMessage')
     async def test_onboarding_return(self):
-        await self.private('/start');a=self.calls[-1][1]['text'];await self.private('/start',2);b=self.calls[-1][1]['text'];self.assertNotEqual(a,b);self.assertEqual(len(self.calls),2)
+        await self.private('/start');a=self.calls[-1][1]['text'];await self.private('/start',2);b=self.calls[-1][1]['text'];self.assertEqual(a,b);self.assertIn("Developed by Matin Jowkar",b);self.assertEqual(len(self.calls),2)
     async def test_sample_callback(self):
         q={'id':'q','from':{'id':42},'message':{'message_id':1,'chat':{'type':'private','id':42}},'data':'ltx:sample'}
         await self.call('/telegram/webhook',{'update_id':1,'callback_query':q},self.hook);self.assertEqual([x[0] for x in self.calls],['answerCallbackQuery','sendRichMessage'])
